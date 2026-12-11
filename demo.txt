@@ -1,3 +1,3 @@
 
-this is the updated version of the file content
+This is the updated version of the file content
 Learning Github API GET, POST, PATCH, PUT requests
